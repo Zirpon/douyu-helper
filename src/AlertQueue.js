@@ -52,7 +52,7 @@ export default class AlertQueue {
             //console.log('show alert:', GM_getValue('show_alert'));
             this.closeAlert();
         } else {
-            this.term_func(1);
+            //this.term_func(1);
         }
     }
 

@@ -10,6 +10,18 @@ var followURL = `https://www.douyu.com/wgapi/livenc/liveweb/follow/list?sort=0&c
 var getFansBadgeListURL = 'https://www.douyu.com/member/cp/getFansBadgeList';
 var selectVoice = undefined;
 
+// 语音同步控制
+var pendingSpeakCount = 0;
+var needReloadAfterSpeak = false;
+
+function _onSpeakEnd() {
+    pendingSpeakCount--;
+    if (pendingSpeakCount <= 0 && needReloadAfterSpeak) {
+        needReloadAfterSpeak = false;
+        reloadPage();
+    }
+}
+
 function initScript() {
     shim_GM_notification();
     /*--- Cross-browser Shim code follows:
@@ -196,12 +208,20 @@ function append_notify(res) {
             let strStatus = status == true ? '开播了' : '下播了';
             var notificationDetails = (function () {
                 var tempUrl = res.data.list[each].url;
+                // 在 speak 调用处加上兜底：
+                pendingSpeakCount++;
+                let fallbackTimer = setTimeout(() => {
+                    // 避免重复回调
+                    clearTimeout(fallbackTimer);
+                    _onSpeakEnd();
+                }, 20000); // 20s 超时兜底
                 speak(
                     {
                         text: res.data.list[each].nickname + strStatus,
                     },
                     function () {
                         console.log('语音播放结束');
+                        _onSpeakEnd();
                     },
                     function () {
                         console.log('语音开始播放');
@@ -242,6 +262,7 @@ function append_notify(res) {
                     },
                     function () {
                         console.log('语音播放结束');
+                        _onSpeakEnd();
                     },
                     function () {
                         console.log('语音开始播放');
@@ -264,7 +285,11 @@ function append_notify(res) {
         }
     }
     if (init_flag != 0 && changed == 1 && GM_getValue('GM_notice', true) == true) {
-        reloadPage();
+        if (pendingSpeakCount > 0) {
+            needReloadAfterSpeak = true; // ★
+        } else {
+            reloadPage();
+        }
     }
 
     init_flag = 1;
@@ -354,7 +379,7 @@ function showHeroByToken(timerZhmIcon) {
     );
 
     //console.log(heroElements2);
-
+    let bClearTimer = false;
     for (let i = 0; i < heroElements2.snapshotLength; i++) {
         let node = heroElements2.snapshotItem(i);
         var roomlink = node.getElementsByTagName('a')[0];
@@ -365,10 +390,14 @@ function showHeroByToken(timerZhmIcon) {
         if (roomid in save_fansBadgeList) {
             // 当前直播的牌子直播间 彩虹框圈住
             if (true || save[roomid] == true) {
-                clearInterval(timerZhmIcon); // 取消定时器
+                if (!bClearTimer) {
+                    clearInterval(timerZhmIcon); // 取消定时器
+                    bClearTimer = true;
+                }
                 //CSS渐变彩虹边框 https://juejin.cn/post/7017701121619656711
                 node.firstChild.style.border = '4px solid';
-                node.firstChild.style.borderImageSource = 'linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet, red)';
+                node.firstChild.style.borderImageSource =
+                    'linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet, red)';
                 //'linear-gradient(in hsl longer hue 45deg, red 0 0)';
                 node.firstChild.style.borderImageSlice = '1';
                 /*
@@ -421,4 +450,3 @@ function showHeroByToken(timerZhmIcon) {
 }
 
 export { G_ALERT_QUEUE, initScript, speak };
-
