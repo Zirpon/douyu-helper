@@ -7,8 +7,28 @@ import dota2_heros from './dota2_heros_with_traits';
 import darkcarnival2 from './darkcarnival_act2_token';
 import dc_token_url2 from './darkcarnival_act2_token_url';
 
-// 第一幕 + 第二幕代币数据合并
-const allDarkcarnival = { ...darkcarnival, ...darkcarnival2 };
+// 幕配置：第一幕 午夜逃亡 / 第二幕 混乱寰宇
+const ACTS = {
+    1: {
+        name: '午夜逃亡',
+        icon: 'https://raw.githubusercontent.com/Zirpon/douyu-helper/main/src/dota2_darkcarnival/assets/img/act1_icon.png',
+        tokens: darkcarnival,
+        urls: dc_token_url,
+        heroTrait: 'darkcarnival',
+    },
+    2: {
+        name: '混乱寰宇',
+        icon: 'https://raw.githubusercontent.com/Zirpon/douyu-helper/main/src/dota2_darkcarnival/assets/img/act2_icon.png',
+        tokens: darkcarnival2,
+        urls: dc_token_url2,
+        heroTrait: 'darkcarnival2',
+    },
+};
+
+// 默认显示第二幕
+let currentAct = 2;
+
+// 所有代币图片（用于预加载）
 const allTokenUrl = { ...dc_token_url, ...dc_token_url2 };
 
 // 构建中文名 → 英文名 映射
@@ -125,7 +145,9 @@ function hitSearchKey(searchKeys) {
         let intersection = [];
         let terminate = false;
 
-        Object.keys(allDarkcarnival).forEach(function (key) {
+        // 只按当前幕的代币数据筛选
+        const currentTokens = ACTS[currentAct].tokens;
+        Object.keys(currentTokens).forEach(function (key) {
             if (terminate) {
                 return;
             }
@@ -134,8 +156,8 @@ function hitSearchKey(searchKeys) {
                 //console.log(key);
 
                 let tmp = [];
-                Object.keys(darkcarnival[key]).forEach(function (key2) {
-                    tmp = tmp.concat(allDarkcarnival[key][key2]);
+                Object.keys(currentTokens[key]).forEach(function (key2) {
+                    tmp = tmp.concat(currentTokens[key][key2]);
                 });
 
                 //console.log(tmp);
@@ -217,74 +239,103 @@ function resourceLoaded(todoFunc) {
         //imgList.push(img);
     });
 }
-// 初始化 为网页 增加 代币按钮列表
-function renderTokenButtonList() {
-    function insertBefore(node, newElement) {
-        node.insertBefore(newElement, node.firstChild);
+// 渲染当前幕的代币按钮列表
+function renderTokenList() {
+    const tokenlistdiv = document.getElementById('tokenlistdiv');
+    if (!tokenlistdiv) {
+        return;
     }
+    tokenlistdiv.innerHTML = '';
 
-    // 代币按钮列表 样式 设置
-    const tokenlistdiv = document.createElement('div');
-    tokenlistdiv.id = 'tokenlistdiv';
-    // 横向 居中 紧凑排列
-    tokenlistdiv.style =
-        'width: 100%;height: 100%;text-align: center;justify-content:safe center;align-items: center;display: flex;flex-direction: row-reverse;';
-    // 按钮 样式 设置
-    Object.keys(allTokenUrl).forEach(function (key) {
+    const urls = ACTS[currentAct].urls;
+    Object.keys(urls).forEach(function (key) {
         const tokennode = document.createElement('div');
-        //tokennode.style.padding = '100px 2px';
         tokennode.style.marginRight = '10px';
         const tokennode_inputdiv = document.createElement('div');
         const tokennode_input = document.createElement('input');
         tokennode_input.type = 'checkbox';
         tokennode_input.id = 'input-' + key;
-        tokennode_input.style.backgroundImage = "url('" + allTokenUrl[key].url + "')";
+        tokennode_input.style.backgroundImage = "url('" + urls[key].url + "')";
         tokennode_input.style.backgroundRepeat = 'no-repeat';
         tokennode_input.style.backgroundPosition = 'center';
         tokennode_input.style.marginBottom = '10px';
+        tokennode_input.addEventListener('change', function () {
+            var tmpoutput = [];
+            document.querySelectorAll('#tokenlistdiv input[type="checkbox"]').forEach(function (input) {
+                if (input.checked) {
+                    tmpoutput.push(input.id.slice('input-'.length));
+                }
+            });
+            hitSearchKey(tmpoutput);
+        });
 
         tokennode_inputdiv.appendChild(tokennode_input);
 
         const tokennode_text = document.createElement('div');
         tokennode_text.style = 'font-size: 20px;color: #fefefe;text-shadow: 0 0 0.5em #0ae642, 0 0 0.2em #5c5c5c;';
-        tokennode_text.innerHTML = allTokenUrl[key].name;
+        tokennode_text.innerHTML = urls[key].name;
 
         tokennode.appendChild(tokennode_inputdiv);
         tokennode.appendChild(tokennode_text);
-
-        //console.log('img', allTokenUrl[key].url, allTokenUrl[key].name);
-
         tokenlistdiv.appendChild(tokennode);
-        //console.log(key, allTokenUrl[key]);
     });
+}
+
+// 切换幕：更新图标状态、代币列表、英雄代币标记，并重置筛选
+function switchAct(actNum) {
+    if (currentAct === actNum) {
+        return;
+    }
+    currentAct = actNum;
+    document.querySelectorAll('.dc_act_btn').forEach(function (btn) {
+        btn.classList.toggle('active', btn.dataset.act === String(actNum));
+        btn.style.border = btn.dataset.act === String(actNum) ? '3px solid #ffd54a' : '3px solid #999';
+        btn.style.opacity = btn.dataset.act === String(actNum) ? '1' : '0.55';
+    });
+    renderTokenList();
+    initHeroToken();
+    showHeroByToken();
+}
+
+// 初始化 为网页 增加 幕切换图标 + 代币按钮列表
+function renderTokenButtonList() {
+    const panel = document.createElement('div');
+    panel.id = 'dc_panel';
+
+    // 第一行：幕切换图标
+    const actrow = document.createElement('div');
+    actrow.id = 'dc_act_row';
+    Object.keys(ACTS).forEach(function (actKey) {
+        const btn = document.createElement('img');
+        btn.src = ACTS[actKey].icon;
+        btn.alt = ACTS[actKey].name;
+        btn.title = ACTS[actKey].name;
+        btn.className = 'dc_act_btn' + (Number(actKey) === currentAct ? ' active' : '');
+        btn.dataset.act = actKey;
+        btn.style = 'width:52px;height:52px;border-radius:50%;cursor:pointer;box-sizing:border-box;transition:0.2s;' +
+            'border:3px solid ' + (Number(actKey) === currentAct ? '#ffd54a' : '#999') + ';' +
+            'opacity:' + (Number(actKey) === currentAct ? '1' : '0.55') + ';';
+        btn.addEventListener('click', function () {
+            switchAct(Number(actKey));
+        });
+        actrow.appendChild(btn);
+    });
+
+    // 第二行：当前幕的代币按钮
+    const tokenlistdiv = document.createElement('div');
+    tokenlistdiv.id = 'tokenlistdiv';
+    // 横向 居中 紧凑排列
+    tokenlistdiv.style =
+        'width: 100%;height: 100%;text-align: center;justify-content:safe center;align-items: center;display: flex;flex-direction: row-reverse;';
+
+    panel.appendChild(actrow);
+    panel.appendChild(tokenlistdiv);
 
     // 添加为 hero-wrap 的第一个子节点
     const container = document.getElementsByClassName('hero-wrap')[0];
-    insertBefore(container, tokenlistdiv);
+    container.insertBefore(panel, container.firstChild);
 
-    // 为每个代币按钮 注册按键回调函数
-    var inputTag = document.getElementsByTagName('input');
-    var tokenTag = [];
-    for (var i = 0; i < inputTag.length; i++) {
-        if (inputTag[i].id.indexOf('input-') >= 0) {
-            tokenTag.push(inputTag[i]);
-        }
-    }
-    for (var i = 0; i < tokenTag.length; i++) {
-        tokenTag[i].addEventListener('change', function () {
-            var tmpoutput = [];
-
-            for (var i = 0; i < tokenTag.length; i++) {
-                if (tokenTag[i].checked) {
-                    console.log(tokenTag[i].id, tokenTag[i].id.split('-')[1]);
-                    tmpoutput.push(tokenTag[i].id.split('-')[1]);
-                }
-            }
-            hitSearchKey(tmpoutput);
-        });
-
-        //console.log(tokenTag[i].id, tokenTag[i].checked);
-    }
+    renderTokenList();
 }
 // 给页面的每个英雄添加 3个代币属性
 function initHeroToken() {
@@ -312,17 +363,23 @@ function initHeroToken() {
         if (hero == undefined || dota2_heros[hero.name] == undefined) {
             continue;
         }
-        const tokendiv = document.createElement('div');
+        // 切换幕时先清掉旧标记，再按当前幕重建
+        let tokendiv = document.getElementById('tokendiv_' + hero.name);
+        if (tokendiv) {
+            tokendiv.remove();
+        }
+        tokendiv = document.createElement('div');
         tokendiv.id = 'tokendiv_' + hero.name;
         tokendiv.setAttribute('style', 'right:0px;position:absolute;top:10px; z-index:2;opacity:1;');
-        const tokenList = [
-            ...(dota2_heros[hero.name].darkcarnival || []),
-            ...(dota2_heros[hero.name].darkcarnival2 || []),
-        ];
+        const heroTrait = ACTS[currentAct].heroTrait;
+        const tokenList = dota2_heros[hero.name][heroTrait] || [];
         for (let index = 0; index < tokenList.length; index++) {
             const tokenstr = tokenList[index];
+            if (!ACTS[currentAct].urls[tokenstr]) {
+                continue;
+            }
             const token_img = document.createElement('img');
-            token_img.src = allTokenUrl[tokenstr].url;
+            token_img.src = ACTS[currentAct].urls[tokenstr].url;
             token_img.setAttribute('style', 'width:35px;height:35px;');
             tokendiv.appendChild(token_img);
         }

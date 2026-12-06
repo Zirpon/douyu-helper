@@ -1,3 +1,16 @@
+/* 幕切换图标行 */
+#dc_act_row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.dc_act_btn:hover {
+    opacity: 0.85;
+}
+
 /* 创建一个开关按钮的样式 */
 .switch {
     position: relative;
