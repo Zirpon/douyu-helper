@@ -15,10 +15,12 @@ var pendingSpeakCount = 0;
 var needReloadAfterSpeak = false;
 
 function _onSpeakEnd() {
-    pendingSpeakCount--;
-    if (pendingSpeakCount <= 0 && needReloadAfterSpeak) {
+    pendingSpeakCount = Math.max(0, pendingSpeakCount - 1);
+    console.log('[speak end] pending=', pendingSpeakCount, 'needReload=', needReloadAfterSpeak);
+    if (pendingSpeakCount === 0 && needReloadAfterSpeak) {
         needReloadAfterSpeak = false;
-        reloadPage();
+        console.log('[speak end] → 触发 reloadPage(0)');
+        reloadPage(0);
     }
 }
 
@@ -93,16 +95,25 @@ function initScript() {
  * @returns SpeechSynthesisUtterance
  */
 function speak({ text, speechRate, lang, volume, pitch }, endEvent, startEvent) {
-    if (!window.SpeechSynthesisUtterance) {
-        console.warn('当前浏览器不支持文字转语音服务');
-        return;
+    // 保证 endEvent 严格只调用一次，且一定会被调用
+    let _ended = false;
+    function _end() {
+        if (_ended) return;
+        _ended = true;
+        endEvent && endEvent();
     }
 
-    if (!text) {
+    if (!window.SpeechSynthesisUtterance) {
+        console.warn('当前浏览器不支持文字转语音服务');
+        _end();
         return;
     }
-    let onoff = GM_getValue('switchVoice', true);
-    if (onoff != true) {
+    if (!text) {
+        _end();
+        return;
+    }
+    if (GM_getValue('switchVoice', true) != true) {
+        _end();
         return;
     }
 
@@ -120,11 +131,24 @@ function speak({ text, speechRate, lang, volume, pitch }, endEvent, startEvent) 
     }
 
     speechUtterance.onend = function () {
-        endEvent && endEvent();
+        _end();
+    };
+    speechUtterance.onerror = function (e) {
+        console.warn('[speak] error:', e && e.error);
+        _end();
     };
     speechUtterance.onstart = function () {
         startEvent && startEvent();
     };
+
+    // 兜底：onend / onerror 都没触发时，30s 后强制 _end（用 _ended 保证只跑一次）
+    setTimeout(function () {
+        if (!_ended) {
+            console.warn('[speak] fallback timeout, force end');
+            _end();
+        }
+    }, 30000);
+
     var timeFun = window.setInterval(function () {
         window.clearInterval(timeFun);
         speechSynthesis.speak(speechUtterance);
@@ -175,13 +199,27 @@ function shim_GM_notification() {
         }
     };
 }
+/*
+function reloadPage(sec = 5) {
+    var refreshInterval = sec * 1000;
+    var timeFun = window.setInterval(function () {
+        window.clearInterval(timeFun);
+        console.log('[reloadPage] 即将调用 location.reload(), sec=', sec); // ★
+        location.reload();
+    }, refreshInterval);
+}
+*/
 
 function reloadPage(sec = 5) {
-    var refreshInterval = sec * 1000; //* 3600 * 24; // 设置刷新间隔时间（单位：秒）
-    var timeFun = window.setInterval(function () {
-        location.reload();
-        window.clearInterval(timeFun);
-    }, refreshInterval);
+    setTimeout(function () {
+        console.log('[reloadPage] 即将 location.reload()');
+        // 优先用 href 赋值，兼容性最好
+        try {
+            window.location.href = window.location.href;
+        } catch (e) {
+            location.reload();
+        }
+    }, sec * 1000);
 }
 
 var init_flag = 0;
@@ -256,6 +294,13 @@ function append_notify(res) {
             save_name[res.data.list[each].room_id] = res.data.list[each].room_name;
             var notificationDetails_name = (() => {
                 var tempUrl = res.data.list[each].url;
+                // 在 speak 调用处加上兜底：
+                pendingSpeakCount++;
+                let fallbackTimer = setTimeout(() => {
+                    // 避免重复回调
+                    clearTimeout(fallbackTimer);
+                    _onSpeakEnd();
+                }, 20000); // 20s 超时兜底
                 speak(
                     {
                         text: res.data.list[each].nickname + ' 更改了房间标题' + res.data.list[each].room_name,
@@ -284,12 +329,24 @@ function append_notify(res) {
             //changed = 2;
         }
     }
-    if (init_flag != 0 && changed == 1 && GM_getValue('GM_notice', true) == true) {
+    if (init_flag != 0 && changed == 1) {
+        //&& GM_getValue('GM_notice', true) == true
+        console.log('[append_notify] 通过刷新判断: pending=', pendingSpeakCount);
         if (pendingSpeakCount > 0) {
-            needReloadAfterSpeak = true; // ★
+            needReloadAfterSpeak = true;
+            console.log('[append_notify] 挂起刷新');
         } else {
             reloadPage();
         }
+    } else {
+        console.log(
+            '[append_notify] 未通过刷新判断: init_flag=',
+            init_flag,
+            'changed=',
+            changed,
+            'GM_notice=',
+            GM_getValue('GM_notice', true)
+        );
     }
 
     init_flag = 1;

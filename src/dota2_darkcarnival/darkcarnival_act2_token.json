@@ -1,0 +1,367 @@
+{
+  "empress": {
+    "3": [
+      "enchantress"
+    ],
+    "2": [
+      "beastmaster",
+      "venomancer",
+      "treant",
+      "ursa",
+      "lone_druid",
+      "snapfire",
+      "broodmother",
+      "furion",
+      "dark_willow"
+    ],
+    "1": [
+      "naga_siren",
+      "largo",
+      "hoodwink",
+      "crystal_maiden",
+      "lycan",
+      "marci",
+      "queenofpain",
+      "medusa",
+      "wisp",
+      "windrunner"
+    ]
+  },
+  "hierophant": {
+    "1": [
+      "abaddon",
+      "disruptor",
+      "grimstroke",
+      "huskar",
+      "necrolyte",
+      "nyx_assassin",
+      "phantom_assassin",
+      "ringmaster",
+      "shadow_shaman",
+      "slardar",
+      "sven"
+    ],
+    "2": [
+      "bloodseeker",
+      "dark_seer",
+      "dazzle",
+      "juggernaut",
+      "oracle",
+      "pugna",
+      "rubick",
+      "skywrath_mage",
+      "templar_assassin",
+      "warlock"
+    ],
+    "3": [
+      "chen"
+    ]
+  },
+  "chariot": {
+    "1": [
+      "axe",
+      "beastmaster",
+      "bristleback",
+      "earth_spirit",
+      "gyrocopter",
+      "kez",
+      "legion_commander",
+      "magnataur",
+      "marci",
+      "mirana",
+      "pangolier",
+      "phantom_lancer",
+      "primal_beast",
+      "rattletrap",
+      "shredder",
+      "slark",
+      "storm_spirit",
+      "tinker",
+      "troll_warlord",
+      "tusk",
+      "ursa",
+      "viper",
+      "windrunner"
+    ],
+    "2": [
+      "batrider",
+      "centaur",
+      "chaos_knight",
+      "mars"
+    ],
+    "3": [
+      "spirit_breaker"
+    ]
+  },
+  "justice": {
+    "1": [
+      "antimage",
+      "centaur",
+      "disruptor",
+      "drow_ranger",
+      "juggernaut",
+      "kez",
+      "life_stealer",
+      "mars",
+      "obsidian_destroyer",
+      "pangolier",
+      "phantom_assassin",
+      "phantom_lancer",
+      "rattletrap",
+      "razor",
+      "skywrath_mage",
+      "slardar",
+      "tusk",
+      "visage"
+    ],
+    "2": [
+      "bounty_hunter",
+      "dragon_knight",
+      "legion_commander",
+      "silencer",
+      "sniper",
+      "sven",
+      "vengefulspirit"
+    ],
+    "3": [
+      "omniknight"
+    ]
+  },
+  "hanged_man": {
+    "1": [
+      "abaddon",
+      "bane",
+      "broodmother",
+      "crystal_maiden",
+      "grimstroke",
+      "hoodwink",
+      "lich",
+      "medusa",
+      "naga_siren",
+      "nyx_assassin",
+      "puck",
+      "riki",
+      "shadow_demon",
+      "slark",
+      "spectre",
+      "undying",
+      "vengefulspirit",
+      "visage",
+      "weaver"
+    ],
+    "2": [
+      "faceless_void",
+      "huskar",
+      "life_stealer",
+      "lion",
+      "pudge",
+      "queenofpain",
+      "terrorblade"
+    ],
+    "3": [
+      "monkey_king"
+    ]
+  },
+  "temperance": {
+    "1": [
+      "arc_warden",
+      "crystal_maiden",
+      "earth_spirit",
+      "ember_spirit",
+      "kez",
+      "largo",
+      "leshrac",
+      "lich",
+      "lina",
+      "lone_druid",
+      "ogre_magi",
+      "treant",
+      "troll_warlord",
+      "venomancer",
+      "viper",
+      "void_spirit",
+      "weaver",
+      "winter_wyvern",
+      "witch_doctor"
+    ],
+    "2": [
+      "alchemist",
+      "antimage",
+      "invoker",
+      "jakiro",
+      "morphling"
+    ],
+    "3": [
+      "brewmaster"
+    ]
+  },
+  "tower": {
+    "1": [
+      "bristleback",
+      "chaos_knight",
+      "disruptor",
+      "doom_bringer",
+      "enigma",
+      "kunkka",
+      "leshrac",
+      "lina",
+      "night_stalker",
+      "pudge",
+      "rattletrap",
+      "shadow_demon",
+      "shredder",
+      "skeleton_king",
+      "tinker",
+      "tiny",
+      "troll_warlord",
+      "viper",
+      "warlock"
+    ],
+    "2": [
+      "abyssal_underlord",
+      "magnataur",
+      "primal_beast",
+      "sand_king",
+      "techies",
+      "tidehunter"
+    ],
+    "3": [
+      "earthshaker"
+    ]
+  },
+  "moon": {
+    "1": [
+      "bounty_hunter",
+      "dark_willow",
+      "death_prophet",
+      "grimstroke",
+      "hoodwink",
+      "medusa",
+      "naga_siren",
+      "nevermore",
+      "nyx_assassin",
+      "phantom_lancer",
+      "puck",
+      "rubick",
+      "shadow_demon",
+      "shredder",
+      "slardar",
+      "slark",
+      "spectre",
+      "templar_assassin",
+      "terrorblade",
+      "tidehunter"
+    ],
+    "2": [
+      "bane",
+      "drow_ranger",
+      "lycan",
+      "mirana",
+      "night_stalker",
+      "riki"
+    ],
+    "3": [
+      "luna"
+    ]
+  },
+  "sun": {
+    "1": [
+      "alchemist",
+      "batrider",
+      "bristleback",
+      "clinkz",
+      "dragon_knight",
+      "gyrocopter",
+      "jakiro",
+      "largo",
+      "lina",
+      "marci",
+      "meepo",
+      "pangolier",
+      "puck",
+      "ringmaster",
+      "snapfire",
+      "sniper",
+      "techies",
+      "tusk",
+      "windrunner",
+      "witch_doctor"
+    ],
+    "2": [
+      "dawnbreaker",
+      "ember_spirit",
+      "keeper_of_the_light",
+      "ogre_magi",
+      "storm_spirit"
+    ],
+    "3": [
+      "phoenix"
+    ]
+  },
+  "judgement": {
+    "1": [
+      "abaddon",
+      "abyssal_underlord",
+      "ancient_apparition",
+      "bloodseeker",
+      "dawnbreaker",
+      "dazzle",
+      "gyrocopter",
+      "kunkka",
+      "lich",
+      "lion",
+      "obsidian_destroyer",
+      "phantom_assassin",
+      "silencer",
+      "spectre",
+      "visage",
+      "witch_doctor"
+    ],
+    "2": [
+      "axe",
+      "clinkz",
+      "death_prophet",
+      "doom_bringer",
+      "necrolyte",
+      "nevermore",
+      "razor",
+      "skeleton_king",
+      "undying"
+    ],
+    "3": [
+      "zuus"
+    ]
+  },
+  "world": {
+    "1": [
+      "dark_seer",
+      "earth_spirit",
+      "faceless_void",
+      "furion",
+      "invoker",
+      "keeper_of_the_light",
+      "kunkka",
+      "leshrac",
+      "morphling",
+      "obsidian_destroyer",
+      "oracle",
+      "pugna",
+      "ringmaster",
+      "sand_king",
+      "tinker",
+      "weaver"
+    ],
+    "2": [
+      "ancient_apparition",
+      "arc_warden",
+      "enigma",
+      "meepo",
+      "tiny",
+      "void_spirit",
+      "wisp"
+    ],
+    "3": [
+      "elder_titan"
+    ]
+  }
+}

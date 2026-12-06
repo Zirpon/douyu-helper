@@ -17,6 +17,13 @@
 
 -   注意并不是任意代币组合都会指示出英雄 具体参考英雄 所属 代币组合
 
+## 🃏 第二幕（Dark Carnival Act 2）
+
+-   数据：`darkcarnival_act2_token.json` / `darkcarnival_act2_token.js`（11 张塔罗牌标签，按 3/2/1 代币档位分组）
+-   代币图片与名称：`darkcarnival_act2_token_url.js`、`assets/img/act2_*.png`
+-   英雄身上的代币标记：`dota2_heros_with_traits.js` 中的 `darkcarnival2` 字段
+-   `main.js` 已将第一幕与第二幕代币合并到同一套筛选/展示逻辑中
+
 ## 🐞 todolist
 
 > 💥 1.3.4

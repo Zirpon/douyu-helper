@@ -4,6 +4,12 @@ import './assets/styles.css';
 import darkcarnival from './darkcarnival_token';
 import dc_token_url from './darkcarnival_token_url';
 import dota2_heros from './dota2_heros_with_traits';
+import darkcarnival2 from './darkcarnival_act2_token';
+import dc_token_url2 from './darkcarnival_act2_token_url';
+
+// 第一幕 + 第二幕代币数据合并
+const allDarkcarnival = { ...darkcarnival, ...darkcarnival2 };
+const allTokenUrl = { ...dc_token_url, ...dc_token_url2 };
 
 // 构建中文名 → 英文名 映射
 const nameMap = {};
@@ -119,7 +125,7 @@ function hitSearchKey(searchKeys) {
         let intersection = [];
         let terminate = false;
 
-        Object.keys(darkcarnival).forEach(function (key) {
+        Object.keys(allDarkcarnival).forEach(function (key) {
             if (terminate) {
                 return;
             }
@@ -129,7 +135,7 @@ function hitSearchKey(searchKeys) {
 
                 let tmp = [];
                 Object.keys(darkcarnival[key]).forEach(function (key2) {
-                    tmp = tmp.concat(darkcarnival[key][key2]);
+                    tmp = tmp.concat(allDarkcarnival[key][key2]);
                 });
 
                 //console.log(tmp);
@@ -186,27 +192,27 @@ function resourceLoaded(todoFunc) {
     //let imgList = [];
     let loadCount = 0;
     // 因为英雄div渲染是由 JavaScript 完成 所以不能只能在load完以后再修改
-    Object.keys(dc_token_url).forEach(function (key) {
+    Object.keys(allTokenUrl).forEach(function (key) {
         // 触发网络请求 让浏览器缓存图片
         // https://juejin.cn/post/7340167256267391012
         const img = new Image();
         img.alt = key;
-        img.title = dc_token_url[key].name;
+        img.title = allTokenUrl[key].name;
         img.onerror = () => {
             // 图片加载失败则重试
-            img.src = dc_token_url[key].url;
+            img.src = allTokenUrl[key].url;
             //alert('图片加载失败:' + img.title + '/' + img.src + ',请按F5重新刷新页面');
         };
         img.onload = () => {
             loadCount++;
             console.log(loadCount, img.alt, img.title, img.src);
 
-            if (loadCount >= Object.keys(dc_token_url).length) {
+            if (loadCount >= Object.keys(allTokenUrl).length) {
                 flagResLoaded = true;
                 todoFunc();
             }
         };
-        img.src = dc_token_url[key].url;
+        img.src = allTokenUrl[key].url;
 
         //imgList.push(img);
     });
@@ -224,7 +230,7 @@ function renderTokenButtonList() {
     tokenlistdiv.style =
         'width: 100%;height: 100%;text-align: center;justify-content:safe center;align-items: center;display: flex;flex-direction: row-reverse;';
     // 按钮 样式 设置
-    Object.keys(dc_token_url).forEach(function (key) {
+    Object.keys(allTokenUrl).forEach(function (key) {
         const tokennode = document.createElement('div');
         //tokennode.style.padding = '100px 2px';
         tokennode.style.marginRight = '10px';
@@ -232,7 +238,7 @@ function renderTokenButtonList() {
         const tokennode_input = document.createElement('input');
         tokennode_input.type = 'checkbox';
         tokennode_input.id = 'input-' + key;
-        tokennode_input.style.backgroundImage = "url('" + dc_token_url[key].url + "')";
+        tokennode_input.style.backgroundImage = "url('" + allTokenUrl[key].url + "')";
         tokennode_input.style.backgroundRepeat = 'no-repeat';
         tokennode_input.style.backgroundPosition = 'center';
         tokennode_input.style.marginBottom = '10px';
@@ -241,15 +247,15 @@ function renderTokenButtonList() {
 
         const tokennode_text = document.createElement('div');
         tokennode_text.style = 'font-size: 20px;color: #fefefe;text-shadow: 0 0 0.5em #0ae642, 0 0 0.2em #5c5c5c;';
-        tokennode_text.innerHTML = dc_token_url[key].name;
+        tokennode_text.innerHTML = allTokenUrl[key].name;
 
         tokennode.appendChild(tokennode_inputdiv);
         tokennode.appendChild(tokennode_text);
 
-        //console.log('img', dc_token_url[key].url, dc_token_url[key].name);
+        //console.log('img', allTokenUrl[key].url, allTokenUrl[key].name);
 
         tokenlistdiv.appendChild(tokennode);
-        //console.log(key, dc_token_url[key]);
+        //console.log(key, allTokenUrl[key]);
     });
 
     // 添加为 hero-wrap 的第一个子节点
@@ -309,11 +315,14 @@ function initHeroToken() {
         const tokendiv = document.createElement('div');
         tokendiv.id = 'tokendiv_' + hero.name;
         tokendiv.setAttribute('style', 'right:0px;position:absolute;top:10px; z-index:2;opacity:1;');
-        const tokenList = dota2_heros[hero.name].darkcarnival;
+        const tokenList = [
+            ...(dota2_heros[hero.name].darkcarnival || []),
+            ...(dota2_heros[hero.name].darkcarnival2 || []),
+        ];
         for (let index = 0; index < tokenList.length; index++) {
             const tokenstr = tokenList[index];
             const token_img = document.createElement('img');
-            token_img.src = dc_token_url[tokenstr].url;
+            token_img.src = allTokenUrl[tokenstr].url;
             token_img.setAttribute('style', 'width:35px;height:35px;');
             tokendiv.appendChild(token_img);
         }
