@@ -84,15 +84,7 @@ const darkcarnivalAct2 = {
     },
     justice: {
         3: ['omniknight'],
-        2: [
-            'bounty_hunter',
-            'dragon_knight',
-            'legion_commander',
-            'silencer',
-            'sniper',
-            'sven',
-            'vengefulspirit',
-        ],
+        2: ['bounty_hunter', 'dragon_knight', 'legion_commander', 'silencer', 'sniper', 'sven', 'vengefulspirit'],
         1: [
             'antimage',
             'centaur',
@@ -116,15 +108,7 @@ const darkcarnivalAct2 = {
     },
     hanged_man: {
         3: ['monkey_king'],
-        2: [
-            'faceless_void',
-            'huskar',
-            'life_stealer',
-            'lion',
-            'pudge',
-            'queenofpain',
-            'terrorblade',
-        ],
+        2: ['faceless_void', 'huskar', 'life_stealer', 'lion', 'pudge', 'queenofpain', 'terrorblade'],
         1: [
             'abaddon',
             'bane',
@@ -139,12 +123,14 @@ const darkcarnivalAct2 = {
             'puck',
             'riki',
             'shadow_demon',
+            'shadow_shaman',
             'slark',
             'spectre',
             'undying',
             'vengefulspirit',
             'visage',
             'weaver',
+            'winter_wyvern',
         ],
     },
     temperance: {
@@ -207,6 +193,7 @@ const darkcarnivalAct2 = {
             'grimstroke',
             'hoodwink',
             'medusa',
+            'muerta',
             'naga_siren',
             'nevermore',
             'nyx_assassin',
@@ -214,6 +201,7 @@ const darkcarnivalAct2 = {
             'puck',
             'rubick',
             'shadow_demon',
+            'shadow_shaman',
             'shredder',
             'slardar',
             'slark',
@@ -258,6 +246,7 @@ const darkcarnivalAct2 = {
             'doom_bringer',
             'necrolyte',
             'nevermore',
+            'muerta',
             'razor',
             'skeleton_king',
             'undying',
@@ -283,15 +272,7 @@ const darkcarnivalAct2 = {
     },
     world: {
         3: ['elder_titan'],
-        2: [
-            'ancient_apparition',
-            'arc_warden',
-            'enigma',
-            'meepo',
-            'tiny',
-            'void_spirit',
-            'wisp',
-        ],
+        2: ['ancient_apparition', 'arc_warden', 'enigma', 'meepo', 'tiny', 'void_spirit', 'wisp'],
         1: [
             'dark_seer',
             'earth_spirit',
@@ -309,6 +290,7 @@ const darkcarnivalAct2 = {
             'sand_king',
             'tinker',
             'weaver',
+            'winter_wyvern',
         ],
     },
 };

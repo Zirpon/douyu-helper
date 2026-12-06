@@ -6,7 +6,7 @@ const dota2_heros = {
         name: 'antimage',
         act3_tag: ['mystic', 'mystic', 'robe'],
         darkcarnival: ['magician', 'high_priestess', 'emperor'],
-        darkcarnival2: ['justice', 'temperance'],
+        darkcarnival2: ['justice', 'temperance', 'temperance'],
     },
     axe: {
         url: 'wiki.dota2.com.cn/hero/axe',
@@ -15,7 +15,7 @@ const dota2_heros = {
         name: 'axe',
         act3_tag: ['blood', 'armor', 'armor'],
         darkcarnival: ['strength', 'strength', 'hermit'],
-        darkcarnival2: ['chariot', 'judgement'],
+        darkcarnival2: ['chariot', 'judgement', 'judgement'],
     },
     bane: {
         url: 'wiki.dota2.com.cn/hero/bane',
@@ -24,7 +24,7 @@ const dota2_heros = {
         name: 'bane',
         act3_tag: ['void', 'void', 'void'],
         darkcarnival: ['high_priestess', 'high_priestess', 'death'],
-        darkcarnival2: ['hanged_man', 'moon'],
+        darkcarnival2: ['hanged_man', 'moon', 'moon'],
     },
     bloodseeker: {
         url: 'wiki.dota2.com.cn/hero/bloodseeker',
@@ -33,7 +33,7 @@ const dota2_heros = {
         name: 'bloodseeker',
         act3_tag: ['blood', 'blood', 'mask'],
         darkcarnival: ['magician', 'high_priestess', 'wheel_of_fortune'],
-        darkcarnival2: ['hierophant', 'judgement'],
+        darkcarnival2: ['hierophant', 'hierophant', 'judgement'],
     },
     crystal_maiden: {
         url: 'wiki.dota2.com.cn/hero/crystal_maiden',
@@ -51,7 +51,7 @@ const dota2_heros = {
         name: 'drow_ranger',
         act3_tag: ['frost', 'armor', 'cape'],
         darkcarnival: ['magician', 'magician', 'hermit'],
-        darkcarnival2: ['justice', 'moon'],
+        darkcarnival2: ['justice', 'moon', 'moon'],
     },
     earthshaker: {
         url: 'wiki.dota2.com.cn/hero/earthshaker',
@@ -60,7 +60,7 @@ const dota2_heros = {
         name: 'earthshaker',
         act3_tag: ['nature', 'fur', 'fur'],
         darkcarnival: ['strength', 'strength', 'hermit'],
-        darkcarnival2: ['tower'],
+        darkcarnival2: ['tower', 'tower', 'tower'],
     },
     juggernaut: {
         url: 'wiki.dota2.com.cn/hero/juggernaut',
@@ -69,7 +69,7 @@ const dota2_heros = {
         name: 'juggernaut',
         act3_tag: ['blood', 'mask', 'ward'],
         darkcarnival: ['emperor', 'strength', 'strength'],
-        darkcarnival2: ['hierophant', 'justice'],
+        darkcarnival2: ['hierophant', 'hierophant', 'justice'],
     },
     mirana: {
         url: 'wiki.dota2.com.cn/hero/mirana',
@@ -78,7 +78,7 @@ const dota2_heros = {
         name: 'mirana',
         act3_tag: ['armor', 'fur', 'partner'],
         darkcarnival: ['emperor', 'lovers', 'star'],
-        darkcarnival2: ['chariot', 'moon'],
+        darkcarnival2: ['chariot', 'moon', 'moon'],
     },
     morphling: {
         url: 'wiki.dota2.com.cn/hero/morphling',
@@ -87,7 +87,7 @@ const dota2_heros = {
         name: 'morphling',
         act3_tag: ['tide', 'tide', 'illusion'],
         darkcarnival: ['hermit', 'wheel_of_fortune', 'wheel_of_fortune'],
-        darkcarnival2: ['temperance', 'world'],
+        darkcarnival2: ['temperance', 'temperance', 'world'],
     },
     nevermore: {
         url: 'wiki.dota2.com.cn/hero/nevermore',
@@ -96,7 +96,7 @@ const dota2_heros = {
         name: 'nevermore',
         act3_tag: ['flame', 'void', 'void'],
         darkcarnival: ['devil', 'devil', 'death'],
-        darkcarnival2: ['judgement', 'moon'],
+        darkcarnival2: ['moon', 'judgement', 'judgement'],
     },
     phantom_lancer: {
         url: 'wiki.dota2.com.cn/hero/phantom_lancer',
@@ -123,7 +123,7 @@ const dota2_heros = {
         name: 'pudge',
         act3_tag: ['blood', 'blood', 'blood'],
         darkcarnival: ['fool', 'devil', 'devil'],
-        darkcarnival2: ['hanged_man', 'tower'],
+        darkcarnival2: ['hanged_man', 'hanged_man', 'tower'],
     },
     razor: {
         url: 'wiki.dota2.com.cn/hero/razor',
@@ -132,7 +132,7 @@ const dota2_heros = {
         name: 'razor',
         act3_tag: ['storm', 'storm', 'mask'],
         darkcarnival: ['devil', 'emperor', 'emperor'],
-        darkcarnival2: ['judgement', 'justice'],
+        darkcarnival2: ['justice', 'judgement', 'judgement'],
     },
     sand_king: {
         url: 'wiki.dota2.com.cn/hero/sand_king',
@@ -141,7 +141,7 @@ const dota2_heros = {
         name: 'sand_king',
         act3_tag: ['nature', 'nature', 'blood'],
         darkcarnival: ['hermit', 'hermit', 'star'],
-        darkcarnival2: ['tower', 'world'],
+        darkcarnival2: ['tower', 'tower', 'world'],
     },
     storm_spirit: {
         url: 'wiki.dota2.com.cn/hero/storm_spirit',
@@ -150,7 +150,7 @@ const dota2_heros = {
         name: 'storm_spirit',
         act3_tag: ['storm', 'armor', 'robe'],
         darkcarnival: ['fool', 'devil', 'emperor'],
-        darkcarnival2: ['chariot', 'sun'],
+        darkcarnival2: ['chariot', 'sun', 'sun'],
     },
     sven: {
         url: 'wiki.dota2.com.cn/hero/sven',
@@ -159,7 +159,7 @@ const dota2_heros = {
         name: 'sven',
         act3_tag: ['storm', 'armor', 'helmet'],
         darkcarnival: ['strength', 'strength', 'strength'],
-        darkcarnival2: ['hierophant', 'justice'],
+        darkcarnival2: ['hierophant', 'justice', 'justice'],
     },
     tiny: {
         url: 'wiki.dota2.com.cn/hero/tiny',
@@ -168,7 +168,7 @@ const dota2_heros = {
         name: 'tiny',
         act3_tag: ['nature', 'nature', 'blood'],
         darkcarnival: ['fool', 'star', 'star'],
-        darkcarnival2: ['tower', 'world'],
+        darkcarnival2: ['tower', 'world', 'world'],
     },
     vengefulspirit: {
         url: 'wiki.dota2.com.cn/hero/vengefulspirit',
@@ -177,7 +177,7 @@ const dota2_heros = {
         name: 'vengefulspirit',
         act3_tag: ['mystic', 'robe', 'illusion'],
         darkcarnival: ['emperor', 'lovers', 'death'],
-        darkcarnival2: ['hanged_man', 'justice'],
+        darkcarnival2: ['justice', 'justice', 'hanged_man'],
     },
     windrunner: {
         url: 'wiki.dota2.com.cn/hero/windrunner',
@@ -186,7 +186,7 @@ const dota2_heros = {
         name: 'windrunner',
         act3_tag: ['nature', 'robe', 'cape'],
         darkcarnival: ['strength', 'hermit', 'star'],
-        darkcarnival2: ['chariot', 'empress', 'sun'],
+        darkcarnival2: ['empress', 'chariot', 'sun'],
     },
     zuus: {
         url: 'wiki.dota2.com.cn/hero/zuus',
@@ -195,7 +195,7 @@ const dota2_heros = {
         name: 'zuus',
         act3_tag: ['storm', 'storm', 'robe'],
         darkcarnival: ['fool', 'fool', 'devil'],
-        darkcarnival2: ['judgement'],
+        darkcarnival2: ['judgement', 'judgement', 'judgement'],
     },
     kunkka: {
         url: 'wiki.dota2.com.cn/hero/kunkka',
@@ -204,7 +204,7 @@ const dota2_heros = {
         name: 'kunkka',
         act3_tag: ['tide', 'tide', 'robe'],
         darkcarnival: ['emperor', 'emperor', 'strength'],
-        darkcarnival2: ['judgement', 'tower', 'world'],
+        darkcarnival2: ['tower', 'judgement', 'world'],
     },
     lina: {
         url: 'wiki.dota2.com.cn/hero/lina',
@@ -213,7 +213,7 @@ const dota2_heros = {
         name: 'lina',
         act3_tag: ['flame', 'flame', 'robe'],
         darkcarnival: ['magician', 'magician', 'devil'],
-        darkcarnival2: ['sun', 'temperance', 'tower'],
+        darkcarnival2: ['temperance', 'tower', 'sun'],
     },
     lion: {
         url: 'wiki.dota2.com.cn/hero/lion',
@@ -222,7 +222,7 @@ const dota2_heros = {
         name: 'lion',
         act3_tag: ['mystic', 'mystic', 'cape'],
         darkcarnival: ['magician', 'devil', 'devil'],
-        darkcarnival2: ['hanged_man', 'judgement'],
+        darkcarnival2: ['hanged_man', 'hanged_man', 'judgement'],
     },
     shadow_shaman: {
         url: 'wiki.dota2.com.cn/hero/shadow_shaman',
@@ -231,7 +231,7 @@ const dota2_heros = {
         name: 'shadow_shaman',
         act3_tag: ['mask', 'ward', 'ward'],
         darkcarnival: ['high_priestess', 'high_priestess', 'hermit'],
-        darkcarnival2: ['hierophant'],
+        darkcarnival2: ['hierophant', 'hanged_man', 'moon'],
     },
     slardar: {
         url: 'wiki.dota2.com.cn/hero/slardar',
@@ -249,7 +249,7 @@ const dota2_heros = {
         name: 'tidehunter',
         act3_tag: ['tide', 'tide', 'scale'],
         darkcarnival: ['emperor', 'hermit', 'hermit'],
-        darkcarnival2: ['moon', 'tower'],
+        darkcarnival2: ['tower', 'tower', 'moon'],
     },
     witch_doctor: {
         url: 'wiki.dota2.com.cn/hero/witch_doctor',
@@ -258,7 +258,7 @@ const dota2_heros = {
         name: 'witch_doctor',
         act3_tag: ['mystic', 'ward', 'ward'],
         darkcarnival: ['hermit', 'star', 'death'],
-        darkcarnival2: ['judgement', 'sun', 'temperance'],
+        darkcarnival2: ['temperance', 'sun', 'judgement'],
     },
     lich: {
         url: 'wiki.dota2.com.cn/hero/lich',
@@ -267,7 +267,7 @@ const dota2_heros = {
         name: 'lich',
         act3_tag: ['frost', 'frost', 'robe'],
         darkcarnival: ['magician', 'death', 'death'],
-        darkcarnival2: ['hanged_man', 'judgement', 'temperance'],
+        darkcarnival2: ['hanged_man', 'temperance', 'judgement'],
     },
     riki: {
         url: 'wiki.dota2.com.cn/hero/riki',
@@ -276,7 +276,7 @@ const dota2_heros = {
         name: 'riki',
         act3_tag: ['blood', 'fur', 'robe'],
         darkcarnival: ['magician', 'magician', 'devil'],
-        darkcarnival2: ['hanged_man', 'moon'],
+        darkcarnival2: ['hanged_man', 'moon', 'moon'],
     },
     enigma: {
         url: 'wiki.dota2.com.cn/hero/enigma',
@@ -285,7 +285,7 @@ const dota2_heros = {
         name: 'enigma',
         act3_tag: ['void', 'minion', 'minion'],
         darkcarnival: ['high_priestess', 'star', 'star'],
-        darkcarnival2: ['tower', 'world'],
+        darkcarnival2: ['tower', 'world', 'world'],
     },
     tinker: {
         url: 'wiki.dota2.com.cn/hero/tinker',
@@ -303,7 +303,7 @@ const dota2_heros = {
         name: 'sniper',
         act3_tag: ['blood', 'cape', 'mask'],
         darkcarnival: ['strength', 'hermit', 'hermit'],
-        darkcarnival2: ['justice', 'sun'],
+        darkcarnival2: ['justice', 'justice', 'sun'],
     },
     necrolyte: {
         url: 'wiki.dota2.com.cn/hero/necrolyte',
@@ -312,7 +312,7 @@ const dota2_heros = {
         name: 'necrolyte',
         act3_tag: ['blood', 'blood', 'robe'],
         darkcarnival: ['emperor', 'death', 'death'],
-        darkcarnival2: ['hierophant', 'judgement'],
+        darkcarnival2: ['hierophant', 'judgement', 'judgement'],
     },
     warlock: {
         url: 'wiki.dota2.com.cn/hero/warlock',
@@ -321,7 +321,7 @@ const dota2_heros = {
         name: 'warlock',
         act3_tag: ['robe', 'minion', 'minion'],
         darkcarnival: ['devil', 'lovers', 'hermit'],
-        darkcarnival2: ['hierophant', 'tower'],
+        darkcarnival2: ['hierophant', 'hierophant', 'tower'],
     },
     beastmaster: {
         url: 'wiki.dota2.com.cn/hero/beastmaster',
@@ -330,7 +330,7 @@ const dota2_heros = {
         name: 'beastmaster',
         act3_tag: ['blood', 'fur', 'minion'],
         darkcarnival: ['devil', 'lovers', 'lovers'],
-        darkcarnival2: ['chariot', 'empress'],
+        darkcarnival2: ['empress', 'empress', 'chariot'],
     },
     queenofpain: {
         url: 'wiki.dota2.com.cn/hero/queenofpain',
@@ -339,7 +339,7 @@ const dota2_heros = {
         name: 'queenofpain',
         act3_tag: ['blood', 'blood', 'armor'],
         darkcarnival: ['high_priestess', 'devil', 'devil'],
-        darkcarnival2: ['empress', 'hanged_man'],
+        darkcarnival2: ['empress', 'hanged_man', 'hanged_man'],
     },
     venomancer: {
         url: 'wiki.dota2.com.cn/hero/venomancer',
@@ -348,7 +348,7 @@ const dota2_heros = {
         name: 'venomancer',
         act3_tag: ['scale', 'ward', 'ward'],
         darkcarnival: ['wheel_of_fortune', 'death', 'death'],
-        darkcarnival2: ['empress', 'temperance'],
+        darkcarnival2: ['empress', 'empress', 'temperance'],
     },
     faceless_void: {
         url: 'wiki.dota2.com.cn/hero/faceless_void',
@@ -357,7 +357,7 @@ const dota2_heros = {
         name: 'faceless_void',
         act3_tag: ['void', 'void', 'armor'],
         darkcarnival: ['fool', 'strength', 'wheel_of_fortune'],
-        darkcarnival2: ['hanged_man', 'world'],
+        darkcarnival2: ['hanged_man', 'hanged_man', 'world'],
     },
     skeleton_king: {
         url: 'wiki.dota2.com.cn/hero/skeleton_king',
@@ -366,7 +366,7 @@ const dota2_heros = {
         name: 'skeleton_king',
         act3_tag: ['blood', 'armor', 'cape'],
         darkcarnival: ['emperor', 'emperor', 'emperor'],
-        darkcarnival2: ['judgement', 'tower'],
+        darkcarnival2: ['tower', 'judgement', 'judgement'],
     },
     death_prophet: {
         url: 'wiki.dota2.com.cn/hero/death_prophet',
@@ -375,7 +375,7 @@ const dota2_heros = {
         name: 'death_prophet',
         act3_tag: ['mystic', 'robe', 'minion'],
         darkcarnival: ['star', 'wheel_of_fortune', 'death'],
-        darkcarnival2: ['judgement', 'moon'],
+        darkcarnival2: ['moon', 'judgement', 'judgement'],
     },
     phantom_assassin: {
         url: 'wiki.dota2.com.cn/hero/phantom_assassin',
@@ -384,7 +384,7 @@ const dota2_heros = {
         name: 'phantom_assassin',
         act3_tag: ['blood', 'helmet', 'cape'],
         darkcarnival: ['strength', 'wheel_of_fortune', 'wheel_of_fortune'],
-        darkcarnival2: ['hierophant', 'judgement', 'justice'],
+        darkcarnival2: ['hierophant', 'justice', 'judgement'],
     },
     pugna: {
         url: 'wiki.dota2.com.cn/hero/pugna',
@@ -393,7 +393,7 @@ const dota2_heros = {
         name: 'pugna',
         act3_tag: ['mystic', 'cape', 'ward'],
         darkcarnival: ['magician', 'star', 'death'],
-        darkcarnival2: ['hierophant', 'world'],
+        darkcarnival2: ['hierophant', 'hierophant', 'world'],
     },
     templar_assassin: {
         url: 'wiki.dota2.com.cn/hero/templar_assassin',
@@ -402,7 +402,7 @@ const dota2_heros = {
         name: 'templar_assassin',
         act3_tag: ['void', 'robe', 'mask'],
         darkcarnival: ['magician', 'high_priestess', 'hermit'],
-        darkcarnival2: ['hierophant', 'moon'],
+        darkcarnival2: ['hierophant', 'hierophant', 'moon'],
     },
     viper: {
         url: 'wiki.dota2.com.cn/hero/viper',
@@ -420,7 +420,7 @@ const dota2_heros = {
         name: 'luna',
         act3_tag: ['armor', 'helmet', 'shield'],
         darkcarnival: ['emperor', 'lovers', 'lovers'],
-        darkcarnival2: ['moon'],
+        darkcarnival2: ['moon', 'moon', 'moon'],
     },
     dragon_knight: {
         url: 'wiki.dota2.com.cn/hero/dragon_knight',
@@ -429,7 +429,7 @@ const dota2_heros = {
         name: 'dragon_knight',
         act3_tag: ['armor', 'shield', 'scale'],
         darkcarnival: ['emperor', 'strength', 'death'],
-        darkcarnival2: ['justice', 'sun'],
+        darkcarnival2: ['justice', 'justice', 'sun'],
     },
     dazzle: {
         url: 'wiki.dota2.com.cn/hero/dazzle',
@@ -438,7 +438,7 @@ const dota2_heros = {
         name: 'dazzle',
         act3_tag: ['blood', 'mystic', 'robe'],
         darkcarnival: ['lovers', 'lovers', 'star'],
-        darkcarnival2: ['hierophant', 'judgement'],
+        darkcarnival2: ['hierophant', 'hierophant', 'judgement'],
     },
     rattletrap: {
         url: 'wiki.dota2.com.cn/hero/rattletrap',
@@ -465,7 +465,7 @@ const dota2_heros = {
         name: 'furion',
         act3_tag: ['nature', 'cape', 'minion'],
         darkcarnival: ['magician', 'high_priestess', 'high_priestess'],
-        darkcarnival2: ['empress', 'world'],
+        darkcarnival2: ['empress', 'empress', 'world'],
     },
     life_stealer: {
         url: 'wiki.dota2.com.cn/hero/life_stealer',
@@ -474,7 +474,7 @@ const dota2_heros = {
         name: 'life_stealer',
         act3_tag: ['void', 'blood', 'blood'],
         darkcarnival: ['devil', 'devil', 'death'],
-        darkcarnival2: ['hanged_man', 'justice'],
+        darkcarnival2: ['justice', 'hanged_man', 'hanged_man'],
     },
     dark_seer: {
         url: 'wiki.dota2.com.cn/hero/dark_seer',
@@ -483,7 +483,7 @@ const dota2_heros = {
         name: 'dark_seer',
         act3_tag: ['void', 'robe', 'illusion'],
         darkcarnival: ['high_priestess', 'high_priestess', 'hermit'],
-        darkcarnival2: ['hierophant', 'world'],
+        darkcarnival2: ['hierophant', 'hierophant', 'world'],
     },
     clinkz: {
         url: 'wiki.dota2.com.cn/hero/clinkz',
@@ -492,7 +492,7 @@ const dota2_heros = {
         name: 'clinkz',
         act3_tag: ['flame', 'flame', 'minion'],
         darkcarnival: ['magician', 'strength', 'death'],
-        darkcarnival2: ['judgement', 'sun'],
+        darkcarnival2: ['sun', 'judgement', 'judgement'],
     },
     omniknight: {
         url: 'wiki.dota2.com.cn/hero/omniknight',
@@ -501,7 +501,7 @@ const dota2_heros = {
         name: 'omniknight',
         act3_tag: ['armor', 'armor', 'cape'],
         darkcarnival: ['high_priestess', 'high_priestess', 'emperor'],
-        darkcarnival2: ['justice'],
+        darkcarnival2: ['justice', 'justice', 'justice'],
     },
     enchantress: {
         url: 'wiki.dota2.com.cn/hero/enchantress',
@@ -510,7 +510,7 @@ const dota2_heros = {
         name: 'enchantress',
         act3_tag: ['nature', 'fur', 'minion'],
         darkcarnival: ['fool', 'fool', 'star'],
-        darkcarnival2: ['empress'],
+        darkcarnival2: ['empress', 'empress', 'empress'],
     },
     huskar: {
         url: 'wiki.dota2.com.cn/hero/huskar',
@@ -519,7 +519,7 @@ const dota2_heros = {
         name: 'huskar',
         act3_tag: ['flame', 'blood', 'helmet'],
         darkcarnival: ['high_priestess', 'devil', 'hermit'],
-        darkcarnival2: ['hanged_man', 'hierophant'],
+        darkcarnival2: ['hierophant', 'hanged_man', 'hanged_man'],
     },
     night_stalker: {
         url: 'wiki.dota2.com.cn/hero/night_stalker',
@@ -528,7 +528,7 @@ const dota2_heros = {
         name: 'night_stalker',
         act3_tag: ['nature', 'void', 'mystic'],
         darkcarnival: ['emperor', 'emperor', 'wheel_of_fortune'],
-        darkcarnival2: ['moon', 'tower'],
+        darkcarnival2: ['tower', 'moon', 'moon'],
     },
     broodmother: {
         url: 'wiki.dota2.com.cn/hero/broodmother',
@@ -537,7 +537,7 @@ const dota2_heros = {
         name: 'broodmother',
         act3_tag: ['blood', 'minion', 'minion'],
         darkcarnival: ['lovers', 'hermit', 'wheel_of_fortune'],
-        darkcarnival2: ['empress', 'hanged_man'],
+        darkcarnival2: ['empress', 'empress', 'hanged_man'],
     },
     bounty_hunter: {
         url: 'wiki.dota2.com.cn/hero/bounty_hunter',
@@ -546,7 +546,7 @@ const dota2_heros = {
         name: 'bounty_hunter',
         act3_tag: ['blood', 'mystic', 'mask'],
         darkcarnival: ['devil', 'devil', 'hermit'],
-        darkcarnival2: ['justice', 'moon'],
+        darkcarnival2: ['justice', 'justice', 'moon'],
     },
     weaver: {
         url: 'wiki.dota2.com.cn/hero/weaver',
@@ -564,7 +564,7 @@ const dota2_heros = {
         name: 'jakiro',
         act3_tag: ['flame', 'frost', 'scale'],
         darkcarnival: ['lovers', 'lovers', 'lovers'],
-        darkcarnival2: ['sun', 'temperance'],
+        darkcarnival2: ['temperance', 'temperance', 'sun'],
     },
     batrider: {
         url: 'wiki.dota2.com.cn/hero/batrider',
@@ -573,7 +573,7 @@ const dota2_heros = {
         name: 'batrider',
         act3_tag: ['flame', 'mask', 'partner'],
         darkcarnival: ['lovers', 'lovers', 'wheel_of_fortune'],
-        darkcarnival2: ['chariot', 'sun'],
+        darkcarnival2: ['chariot', 'chariot', 'sun'],
     },
     chen: {
         url: 'wiki.dota2.com.cn/hero/chen',
@@ -582,7 +582,7 @@ const dota2_heros = {
         name: 'chen',
         act3_tag: ['mystic', 'armor', 'minion'],
         darkcarnival: ['high_priestess', 'high_priestess', 'emperor'],
-        darkcarnival2: ['hierophant'],
+        darkcarnival2: ['hierophant', 'hierophant', 'hierophant'],
     },
     spectre: {
         url: 'wiki.dota2.com.cn/hero/spectre',
@@ -591,7 +591,7 @@ const dota2_heros = {
         name: 'spectre',
         act3_tag: ['void', 'void', 'illusion'],
         darkcarnival: ['magician', 'strength', 'strength'],
-        darkcarnival2: ['hanged_man', 'judgement', 'moon'],
+        darkcarnival2: ['hanged_man', 'moon', 'judgement'],
     },
     ancient_apparition: {
         url: 'wiki.dota2.com.cn/hero/ancient_apparition',
@@ -600,7 +600,7 @@ const dota2_heros = {
         name: 'ancient_apparition',
         act3_tag: ['frost', 'frost', 'frost'],
         darkcarnival: ['wheel_of_fortune', 'death', 'death'],
-        darkcarnival2: ['judgement', 'world'],
+        darkcarnival2: ['judgement', 'world', 'world'],
     },
     doom_bringer: {
         url: 'wiki.dota2.com.cn/hero/doom_bringer',
@@ -609,7 +609,7 @@ const dota2_heros = {
         name: 'doom_bringer',
         act3_tag: ['flame', 'armor', 'armor'],
         darkcarnival: ['devil', 'devil', 'devil'],
-        darkcarnival2: ['judgement', 'tower'],
+        darkcarnival2: ['tower', 'judgement', 'judgement'],
     },
     ursa: {
         url: 'wiki.dota2.com.cn/hero/ursa',
@@ -618,7 +618,7 @@ const dota2_heros = {
         name: 'ursa',
         act3_tag: ['nature', 'blood', 'fur'],
         darkcarnival: ['emperor', 'lovers', 'star'],
-        darkcarnival2: ['chariot', 'empress'],
+        darkcarnival2: ['empress', 'empress', 'chariot'],
     },
     spirit_breaker: {
         url: 'wiki.dota2.com.cn/hero/spirit_breaker',
@@ -627,7 +627,7 @@ const dota2_heros = {
         name: 'spirit_breaker',
         act3_tag: ['void', 'armor', 'fur'],
         darkcarnival: ['strength', 'wheel_of_fortune', 'wheel_of_fortune'],
-        darkcarnival2: ['chariot'],
+        darkcarnival2: ['chariot', 'chariot', 'chariot'],
     },
     gyrocopter: {
         url: 'wiki.dota2.com.cn/hero/gyrocopter',
@@ -636,7 +636,7 @@ const dota2_heros = {
         name: 'gyrocopter',
         act3_tag: ['flame', 'armor', 'mask'],
         darkcarnival: ['fool', 'strength', 'star'],
-        darkcarnival2: ['chariot', 'judgement', 'sun'],
+        darkcarnival2: ['chariot', 'sun', 'judgement'],
     },
     alchemist: {
         url: 'wiki.dota2.com.cn/hero/alchemist',
@@ -645,7 +645,7 @@ const dota2_heros = {
         name: 'alchemist',
         act3_tag: ['mystic', 'mystic', 'partner'],
         darkcarnival: ['devil', 'lovers', 'star'],
-        darkcarnival2: ['sun', 'temperance'],
+        darkcarnival2: ['temperance', 'temperance', 'sun'],
     },
     invoker: {
         url: 'wiki.dota2.com.cn/hero/invoker',
@@ -654,7 +654,7 @@ const dota2_heros = {
         name: 'invoker',
         act3_tag: ['mystic', 'robe', 'cape'],
         darkcarnival: ['magician', 'magician', 'devil'],
-        darkcarnival2: ['temperance', 'world'],
+        darkcarnival2: ['temperance', 'temperance', 'world'],
     },
     silencer: {
         url: 'wiki.dota2.com.cn/hero/silencer',
@@ -663,7 +663,7 @@ const dota2_heros = {
         name: 'silencer',
         act3_tag: ['mystic', 'helmet', 'shield'],
         darkcarnival: ['magician', 'emperor', 'emperor'],
-        darkcarnival2: ['judgement', 'justice'],
+        darkcarnival2: ['justice', 'justice', 'judgement'],
     },
     obsidian_destroyer: {
         url: 'wiki.dota2.com.cn/hero/obsidian_destroyer',
@@ -672,7 +672,7 @@ const dota2_heros = {
         name: 'obsidian_destroyer',
         act3_tag: ['nature', 'void', 'void'],
         darkcarnival: [],
-        darkcarnival2: ['judgement', 'justice', 'world'],
+        darkcarnival2: ['justice', 'judgement', 'world'],
     },
     lycan: {
         url: 'wiki.dota2.com.cn/hero/lycan',
@@ -681,7 +681,7 @@ const dota2_heros = {
         name: 'lycan',
         act3_tag: ['armor', 'fur', 'minion'],
         darkcarnival: ['strength', 'strength', 'wheel_of_fortune'],
-        darkcarnival2: ['empress', 'moon'],
+        darkcarnival2: ['empress', 'moon', 'moon'],
     },
     brewmaster: {
         url: 'wiki.dota2.com.cn/hero/brewmaster',
@@ -690,7 +690,7 @@ const dota2_heros = {
         name: 'brewmaster',
         act3_tag: ['flame', 'storm', 'nature'],
         darkcarnival: ['lovers', 'lovers', 'wheel_of_fortune'],
-        darkcarnival2: ['temperance'],
+        darkcarnival2: ['temperance', 'temperance', 'temperance'],
     },
     shadow_demon: {
         url: 'wiki.dota2.com.cn/hero/shadow_demon',
@@ -699,7 +699,7 @@ const dota2_heros = {
         name: 'shadow_demon',
         act3_tag: ['blood', 'mystic', 'cape'],
         darkcarnival: ['devil', 'devil', 'death'],
-        darkcarnival2: ['hanged_man', 'moon', 'tower'],
+        darkcarnival2: ['hanged_man', 'tower', 'moon'],
     },
     lone_druid: {
         url: 'wiki.dota2.com.cn/hero/lone_druid',
@@ -708,7 +708,7 @@ const dota2_heros = {
         name: 'lone_druid',
         act3_tag: ['nature', 'fur', 'partner'],
         darkcarnival: ['lovers', 'hermit', 'hermit'],
-        darkcarnival2: ['empress', 'temperance'],
+        darkcarnival2: ['empress', 'empress', 'temperance'],
     },
     chaos_knight: {
         url: 'wiki.dota2.com.cn/hero/chaos_knight',
@@ -717,7 +717,7 @@ const dota2_heros = {
         name: 'chaos_knight',
         act3_tag: ['void', 'armor', 'illusion'],
         darkcarnival: ['wheel_of_fortune', 'wheel_of_fortune', 'wheel_of_fortune'],
-        darkcarnival2: ['chariot', 'tower'],
+        darkcarnival2: ['chariot', 'chariot', 'tower'],
     },
     meepo: {
         url: 'wiki.dota2.com.cn/hero/meepo',
@@ -726,7 +726,7 @@ const dota2_heros = {
         name: 'meepo',
         act3_tag: ['nature', 'partner', 'partner'],
         darkcarnival: ['magician', 'lovers', 'lovers'],
-        darkcarnival2: ['sun', 'world'],
+        darkcarnival2: ['sun', 'world', 'world'],
     },
     treant: {
         url: 'wiki.dota2.com.cn/hero/treant',
@@ -735,7 +735,7 @@ const dota2_heros = {
         name: 'treant',
         act3_tag: ['nature', 'nature', 'armor'],
         darkcarnival: ['devil', 'hermit', 'star'],
-        darkcarnival2: ['empress', 'temperance'],
+        darkcarnival2: ['empress', 'empress', 'temperance'],
     },
     ogre_magi: {
         url: 'wiki.dota2.com.cn/hero/ogre_magi',
@@ -744,7 +744,7 @@ const dota2_heros = {
         name: 'ogre_magi',
         act3_tag: ['flame', 'mystic', 'partner'],
         darkcarnival: ['fool', 'wheel_of_fortune', 'wheel_of_fortune'],
-        darkcarnival2: ['sun', 'temperance'],
+        darkcarnival2: ['temperance', 'sun', 'sun'],
     },
     undying: {
         url: 'wiki.dota2.com.cn/hero/undying',
@@ -753,7 +753,7 @@ const dota2_heros = {
         name: 'undying',
         act3_tag: ['armor', 'helmet', 'minion'],
         darkcarnival: ['hermit', 'death', 'death'],
-        darkcarnival2: ['hanged_man', 'judgement'],
+        darkcarnival2: ['hanged_man', 'judgement', 'judgement'],
     },
     rubick: {
         url: 'wiki.dota2.com.cn/hero/rubick',
@@ -762,7 +762,7 @@ const dota2_heros = {
         name: 'rubick',
         act3_tag: ['mystic', 'cape', 'mask'],
         darkcarnival: ['magician', 'magician', 'magician'],
-        darkcarnival2: ['hierophant', 'moon'],
+        darkcarnival2: ['hierophant', 'hierophant', 'moon'],
     },
     disruptor: {
         url: 'wiki.dota2.com.cn/hero/disruptor',
@@ -780,7 +780,7 @@ const dota2_heros = {
         name: 'nyx_assassin',
         act3_tag: ['nature', 'armor', 'shield'],
         darkcarnival: ['hermit', 'hermit', 'wheel_of_fortune'],
-        darkcarnival2: ['hanged_man', 'hierophant', 'moon'],
+        darkcarnival2: ['hierophant', 'hanged_man', 'moon'],
     },
     naga_siren: {
         url: 'wiki.dota2.com.cn/hero/naga_siren',
@@ -798,7 +798,7 @@ const dota2_heros = {
         name: 'keeper_of_the_light',
         act3_tag: ['mystic', 'mystic', 'illusion'],
         darkcarnival: ['star', 'star', 'star'],
-        darkcarnival2: ['sun', 'world'],
+        darkcarnival2: ['sun', 'sun', 'world'],
     },
     wisp: {
         url: 'wiki.dota2.com.cn/hero/wisp',
@@ -807,7 +807,7 @@ const dota2_heros = {
         name: 'wisp',
         act3_tag: ['mystic', 'minion', 'partner'],
         darkcarnival: ['fool', 'fool', 'fool'],
-        darkcarnival2: ['empress', 'world'],
+        darkcarnival2: ['empress', 'world', 'world'],
     },
     visage: {
         url: 'wiki.dota2.com.cn/hero/visage',
@@ -816,7 +816,7 @@ const dota2_heros = {
         name: 'visage',
         act3_tag: ['armor', 'minion', 'minion'],
         darkcarnival: ['lovers', 'lovers', 'death'],
-        darkcarnival2: ['hanged_man', 'judgement', 'justice'],
+        darkcarnival2: ['justice', 'hanged_man', 'judgement'],
     },
     slark: {
         url: 'wiki.dota2.com.cn/hero/slark',
@@ -852,7 +852,7 @@ const dota2_heros = {
         name: 'centaur',
         act3_tag: ['blood', 'armor', 'fur'],
         darkcarnival: ['emperor', 'strength', 'strength'],
-        darkcarnival2: ['chariot', 'justice'],
+        darkcarnival2: ['chariot', 'chariot', 'justice'],
     },
     magnataur: {
         url: 'wiki.dota2.com.cn/hero/magnataur',
@@ -861,7 +861,7 @@ const dota2_heros = {
         name: 'magnataur',
         act3_tag: ['mystic', 'fur', 'fur'],
         darkcarnival: ['strength', 'strength', 'wheel_of_fortune'],
-        darkcarnival2: ['chariot', 'tower'],
+        darkcarnival2: ['chariot', 'tower', 'tower'],
     },
     shredder: {
         url: 'wiki.dota2.com.cn/hero/shredder',
@@ -870,7 +870,7 @@ const dota2_heros = {
         name: 'shredder',
         act3_tag: ['nature', 'armor', 'helmet'],
         darkcarnival: ['fool', 'fool', 'wheel_of_fortune'],
-        darkcarnival2: ['chariot', 'moon', 'tower'],
+        darkcarnival2: ['chariot', 'tower', 'moon'],
     },
     bristleback: {
         url: 'wiki.dota2.com.cn/hero/bristleback',
@@ -879,7 +879,7 @@ const dota2_heros = {
         name: 'bristleback',
         act3_tag: ['blood', 'armor', 'mask'],
         darkcarnival: ['devil', 'strength', 'strength'],
-        darkcarnival2: ['chariot', 'sun', 'tower'],
+        darkcarnival2: ['chariot', 'tower', 'sun'],
     },
     tusk: {
         url: 'wiki.dota2.com.cn/hero/tusk',
@@ -897,7 +897,7 @@ const dota2_heros = {
         name: 'skywrath_mage',
         act3_tag: ['mystic', 'armor', 'helmet'],
         darkcarnival: ['magician', 'magician', 'lovers'],
-        darkcarnival2: ['hierophant', 'justice'],
+        darkcarnival2: ['hierophant', 'hierophant', 'justice'],
     },
     abaddon: {
         url: 'wiki.dota2.com.cn/hero/abaddon',
@@ -906,7 +906,7 @@ const dota2_heros = {
         name: 'abaddon',
         act3_tag: ['mystic', 'armor', 'shield'],
         darkcarnival: ['hermit', 'hermit', 'hermit'],
-        darkcarnival2: ['hanged_man', 'hierophant', 'judgement'],
+        darkcarnival2: ['hierophant', 'hanged_man', 'judgement'],
     },
     elder_titan: {
         url: 'wiki.dota2.com.cn/hero/elder_titan',
@@ -915,7 +915,7 @@ const dota2_heros = {
         name: 'elder_titan',
         act3_tag: ['void', 'illusion', 'partner'],
         darkcarnival: ['strength', 'strength', 'hermit'],
-        darkcarnival2: ['world'],
+        darkcarnival2: ['world', 'world', 'world'],
     },
     legion_commander: {
         url: 'wiki.dota2.com.cn/hero/legion_commander',
@@ -924,7 +924,7 @@ const dota2_heros = {
         name: 'legion_commander',
         act3_tag: ['armor', 'helmet', 'cape'],
         darkcarnival: ['emperor', 'emperor', 'death'],
-        darkcarnival2: ['chariot', 'justice'],
+        darkcarnival2: ['chariot', 'justice', 'justice'],
     },
     techies: {
         url: 'wiki.dota2.com.cn/hero/techies',
@@ -933,7 +933,7 @@ const dota2_heros = {
         name: 'techies',
         act3_tag: ['helmet', 'ward', 'partner'],
         darkcarnival: ['fool', 'fool', 'death'],
-        darkcarnival2: ['sun', 'tower'],
+        darkcarnival2: ['tower', 'tower', 'sun'],
     },
     ember_spirit: {
         url: 'wiki.dota2.com.cn/hero/ember_spirit',
@@ -942,7 +942,7 @@ const dota2_heros = {
         name: 'ember_spirit',
         act3_tag: ['flame', 'armor', 'illusion'],
         darkcarnival: ['magician', 'lovers', 'lovers'],
-        darkcarnival2: ['sun', 'temperance'],
+        darkcarnival2: ['temperance', 'sun', 'sun'],
     },
     earth_spirit: {
         url: 'wiki.dota2.com.cn/hero/earth_spirit',
@@ -960,7 +960,7 @@ const dota2_heros = {
         name: 'abyssal_underlord',
         act3_tag: ['flame', 'void', 'scale'],
         darkcarnival: ['devil', 'devil', 'emperor'],
-        darkcarnival2: ['judgement', 'tower'],
+        darkcarnival2: ['tower', 'tower', 'judgement'],
     },
     terrorblade: {
         url: 'wiki.dota2.com.cn/hero/terrorblade',
@@ -969,7 +969,7 @@ const dota2_heros = {
         name: 'terrorblade',
         act3_tag: ['scale', 'illusion', 'illusion'],
         darkcarnival: ['devil', 'strength', 'death'],
-        darkcarnival2: ['hanged_man', 'moon'],
+        darkcarnival2: ['hanged_man', 'hanged_man', 'moon'],
     },
     phoenix: {
         url: 'wiki.dota2.com.cn/hero/phoenix',
@@ -978,7 +978,7 @@ const dota2_heros = {
         name: 'phoenix',
         act3_tag: ['flame', 'flame', 'flame'],
         darkcarnival: ['fool', 'wheel_of_fortune', 'death'],
-        darkcarnival2: ['sun'],
+        darkcarnival2: ['sun', 'sun', 'sun'],
     },
     oracle: {
         url: 'wiki.dota2.com.cn/hero/oracle',
@@ -987,7 +987,7 @@ const dota2_heros = {
         name: 'oracle',
         act3_tag: ['mystic', 'robe', 'robe'],
         darkcarnival: ['high_priestess', 'high_priestess', 'high_priestess'],
-        darkcarnival2: ['hierophant', 'world'],
+        darkcarnival2: ['hierophant', 'hierophant', 'world'],
     },
     winter_wyvern: {
         url: 'wiki.dota2.com.cn/hero/winter_wyvern',
@@ -996,7 +996,7 @@ const dota2_heros = {
         name: 'winter_wyvern',
         act3_tag: ['frost', 'mystic', 'scale'],
         darkcarnival: ['hermit', 'star', 'star'],
-        darkcarnival2: ['temperance'],
+        darkcarnival2: ['hanged_man', 'temperance', 'world'],
     },
     arc_warden: {
         url: 'wiki.dota2.com.cn/hero/arc_warden',
@@ -1005,7 +1005,7 @@ const dota2_heros = {
         name: 'arc_warden',
         act3_tag: ['storm', 'helmet', 'partner'],
         darkcarnival: ['lovers', 'lovers', 'star'],
-        darkcarnival2: ['temperance', 'world'],
+        darkcarnival2: ['temperance', 'world', 'world'],
     },
     monkey_king: {
         url: 'wiki.dota2.com.cn/hero/monkey_king',
@@ -1014,7 +1014,7 @@ const dota2_heros = {
         name: 'monkey_king',
         act3_tag: ['fur', 'fur', 'minion'],
         darkcarnival: ['magician', 'hermit', 'hermit'],
-        darkcarnival2: ['hanged_man'],
+        darkcarnival2: ['hanged_man', 'hanged_man', 'hanged_man'],
     },
     dark_willow: {
         url: 'wiki.dota2.com.cn/hero/dark_willow',
@@ -1023,7 +1023,7 @@ const dota2_heros = {
         name: 'dark_willow',
         act3_tag: ['nature', 'mystic', 'partner'],
         darkcarnival: ['devil', 'high_priestess', 'lovers'],
-        darkcarnival2: ['empress', 'moon'],
+        darkcarnival2: ['empress', 'empress', 'moon'],
     },
     pangolier: {
         url: 'wiki.dota2.com.cn/hero/pangolier',
@@ -1041,7 +1041,7 @@ const dota2_heros = {
         name: 'grimstroke',
         act3_tag: ['robe', 'mask', 'illusion'],
         darkcarnival: ['devil', 'devil', 'lovers'],
-        darkcarnival2: ['hanged_man', 'hierophant', 'moon'],
+        darkcarnival2: ['hierophant', 'hanged_man', 'moon'],
     },
     hoodwink: {
         url: 'wiki.dota2.com.cn/hero/hoodwink',
@@ -1059,7 +1059,7 @@ const dota2_heros = {
         name: 'void_spirit',
         act3_tag: ['void', 'void', 'robe'],
         darkcarnival: ['high_priestess', 'high_priestess', 'hermit'],
-        darkcarnival2: ['temperance', 'world'],
+        darkcarnival2: ['temperance', 'world', 'world'],
     },
     target_dummy: {
         url: 'wiki.dota2.com.cn/hero/target_dummy',
@@ -1076,7 +1076,7 @@ const dota2_heros = {
         name: 'snapfire',
         act3_tag: ['flame', 'scale', 'partner'],
         darkcarnival: ['fool', 'lovers', 'star'],
-        darkcarnival2: ['empress', 'sun'],
+        darkcarnival2: ['empress', 'empress', 'sun'],
     },
     mars: {
         url: 'wiki.dota2.com.cn/hero/mars',
@@ -1085,7 +1085,7 @@ const dota2_heros = {
         name: 'mars',
         act3_tag: ['blood', 'helmet', 'shield'],
         darkcarnival: ['emperor', 'emperor', 'strength'],
-        darkcarnival2: ['chariot', 'justice'],
+        darkcarnival2: ['chariot', 'chariot', 'justice'],
     },
     dawnbreaker: {
         url: 'wiki.dota2.com.cn/hero/dawnbreaker',
@@ -1094,7 +1094,7 @@ const dota2_heros = {
         name: 'dawnbreaker',
         act3_tag: ['flame', 'mystic', 'armor'],
         darkcarnival: ['fool', 'strength', 'star'],
-        darkcarnival2: ['judgement', 'sun'],
+        darkcarnival2: ['sun', 'sun', 'judgement'],
     },
     marci: {
         url: 'wiki.dota2.com.cn/hero/marci',
@@ -1103,7 +1103,7 @@ const dota2_heros = {
         name: 'marci',
         act3_tag: ['blood', 'cape', 'partner'],
         darkcarnival: ['strength', 'strength', 'hermit'],
-        darkcarnival2: ['chariot', 'empress', 'sun'],
+        darkcarnival2: ['empress', 'chariot', 'sun'],
     },
     primal_beast: {
         url: 'wiki.dota2.com.cn/hero/primal_beast',
@@ -1112,7 +1112,7 @@ const dota2_heros = {
         name: 'primal_beast',
         act3_tag: ['blood', 'scale', 'scale'],
         darkcarnival: ['emperor', 'strength', 'strength'],
-        darkcarnival2: ['chariot', 'tower'],
+        darkcarnival2: ['chariot', 'tower', 'tower'],
     },
     muerta: {
         url: 'wiki.dota2.com.cn/hero/muerta',
@@ -1121,6 +1121,7 @@ const dota2_heros = {
         name: 'muerta',
         act3_tag: ['void', 'mystic', 'minion'],
         darkcarnival: ['death', 'death', 'death'],
+        darkcarnival2: ['moon', 'judgement', 'judgement'],
     },
     kez: {
         url: 'wiki.dota2.com.cn/hero/kez',
@@ -1147,7 +1148,7 @@ const dota2_heros = {
         name: 'largo',
         act3_tag: ['blood', 'blood', 'robe'],
         darkcarnival: ['high_priestess', 'star', 'star'],
-        darkcarnival2: ['empress', 'sun', 'temperance'],
+        darkcarnival2: ['empress', 'temperance', 'sun'],
     },
 };
 

@@ -28,18 +28,8 @@
     ]
   },
   "hierophant": {
-    "1": [
-      "abaddon",
-      "disruptor",
-      "grimstroke",
-      "huskar",
-      "necrolyte",
-      "nyx_assassin",
-      "phantom_assassin",
-      "ringmaster",
-      "shadow_shaman",
-      "slardar",
-      "sven"
+    "3": [
+      "chen"
     ],
     "2": [
       "bloodseeker",
@@ -53,11 +43,30 @@
       "templar_assassin",
       "warlock"
     ],
-    "3": [
-      "chen"
+    "1": [
+      "abaddon",
+      "disruptor",
+      "grimstroke",
+      "huskar",
+      "necrolyte",
+      "nyx_assassin",
+      "phantom_assassin",
+      "ringmaster",
+      "shadow_shaman",
+      "slardar",
+      "sven"
     ]
   },
   "chariot": {
+    "3": [
+      "spirit_breaker"
+    ],
+    "2": [
+      "batrider",
+      "centaur",
+      "chaos_knight",
+      "mars"
+    ],
     "1": [
       "axe",
       "beastmaster",
@@ -82,18 +91,21 @@
       "ursa",
       "viper",
       "windrunner"
-    ],
-    "2": [
-      "batrider",
-      "centaur",
-      "chaos_knight",
-      "mars"
-    ],
-    "3": [
-      "spirit_breaker"
     ]
   },
   "justice": {
+    "3": [
+      "omniknight"
+    ],
+    "2": [
+      "bounty_hunter",
+      "dragon_knight",
+      "legion_commander",
+      "silencer",
+      "sniper",
+      "sven",
+      "vengefulspirit"
+    ],
     "1": [
       "antimage",
       "centaur",
@@ -113,21 +125,21 @@
       "slardar",
       "tusk",
       "visage"
-    ],
-    "2": [
-      "bounty_hunter",
-      "dragon_knight",
-      "legion_commander",
-      "silencer",
-      "sniper",
-      "sven",
-      "vengefulspirit"
-    ],
-    "3": [
-      "omniknight"
     ]
   },
   "hanged_man": {
+    "3": [
+      "monkey_king"
+    ],
+    "2": [
+      "faceless_void",
+      "huskar",
+      "life_stealer",
+      "lion",
+      "pudge",
+      "queenofpain",
+      "terrorblade"
+    ],
     "1": [
       "abaddon",
       "bane",
@@ -142,27 +154,27 @@
       "puck",
       "riki",
       "shadow_demon",
+      "shadow_shaman",
       "slark",
       "spectre",
       "undying",
       "vengefulspirit",
       "visage",
-      "weaver"
-    ],
-    "2": [
-      "faceless_void",
-      "huskar",
-      "life_stealer",
-      "lion",
-      "pudge",
-      "queenofpain",
-      "terrorblade"
-    ],
-    "3": [
-      "monkey_king"
+      "weaver",
+      "winter_wyvern"
     ]
   },
   "temperance": {
+    "3": [
+      "brewmaster"
+    ],
+    "2": [
+      "alchemist",
+      "antimage",
+      "invoker",
+      "jakiro",
+      "morphling"
+    ],
     "1": [
       "arc_warden",
       "crystal_maiden",
@@ -183,19 +195,20 @@
       "weaver",
       "winter_wyvern",
       "witch_doctor"
-    ],
-    "2": [
-      "alchemist",
-      "antimage",
-      "invoker",
-      "jakiro",
-      "morphling"
-    ],
-    "3": [
-      "brewmaster"
     ]
   },
   "tower": {
+    "3": [
+      "earthshaker"
+    ],
+    "2": [
+      "abyssal_underlord",
+      "magnataur",
+      "primal_beast",
+      "sand_king",
+      "techies",
+      "tidehunter"
+    ],
     "1": [
       "bristleback",
       "chaos_knight",
@@ -216,41 +229,11 @@
       "troll_warlord",
       "viper",
       "warlock"
-    ],
-    "2": [
-      "abyssal_underlord",
-      "magnataur",
-      "primal_beast",
-      "sand_king",
-      "techies",
-      "tidehunter"
-    ],
-    "3": [
-      "earthshaker"
     ]
   },
   "moon": {
-    "1": [
-      "bounty_hunter",
-      "dark_willow",
-      "death_prophet",
-      "grimstroke",
-      "hoodwink",
-      "medusa",
-      "naga_siren",
-      "nevermore",
-      "nyx_assassin",
-      "phantom_lancer",
-      "puck",
-      "rubick",
-      "shadow_demon",
-      "shredder",
-      "slardar",
-      "slark",
-      "spectre",
-      "templar_assassin",
-      "terrorblade",
-      "tidehunter"
+    "3": [
+      "luna"
     ],
     "2": [
       "bane",
@@ -260,11 +243,42 @@
       "night_stalker",
       "riki"
     ],
-    "3": [
-      "luna"
+    "1": [
+      "bounty_hunter",
+      "dark_willow",
+      "death_prophet",
+      "grimstroke",
+      "hoodwink",
+      "medusa",
+      "muerta",
+      "naga_siren",
+      "nevermore",
+      "nyx_assassin",
+      "phantom_lancer",
+      "puck",
+      "rubick",
+      "shadow_demon",
+      "shadow_shaman",
+      "shredder",
+      "slardar",
+      "slark",
+      "spectre",
+      "templar_assassin",
+      "terrorblade",
+      "tidehunter"
     ]
   },
   "sun": {
+    "3": [
+      "phoenix"
+    ],
+    "2": [
+      "dawnbreaker",
+      "ember_spirit",
+      "keeper_of_the_light",
+      "ogre_magi",
+      "storm_spirit"
+    ],
     "1": [
       "alchemist",
       "batrider",
@@ -286,19 +300,24 @@
       "tusk",
       "windrunner",
       "witch_doctor"
-    ],
-    "2": [
-      "dawnbreaker",
-      "ember_spirit",
-      "keeper_of_the_light",
-      "ogre_magi",
-      "storm_spirit"
-    ],
-    "3": [
-      "phoenix"
     ]
   },
   "judgement": {
+    "3": [
+      "zuus"
+    ],
+    "2": [
+      "axe",
+      "clinkz",
+      "death_prophet",
+      "doom_bringer",
+      "necrolyte",
+      "nevermore",
+      "muerta",
+      "razor",
+      "skeleton_king",
+      "undying"
+    ],
     "1": [
       "abaddon",
       "abyssal_underlord",
@@ -316,23 +335,21 @@
       "spectre",
       "visage",
       "witch_doctor"
-    ],
-    "2": [
-      "axe",
-      "clinkz",
-      "death_prophet",
-      "doom_bringer",
-      "necrolyte",
-      "nevermore",
-      "razor",
-      "skeleton_king",
-      "undying"
-    ],
-    "3": [
-      "zuus"
     ]
   },
   "world": {
+    "3": [
+      "elder_titan"
+    ],
+    "2": [
+      "ancient_apparition",
+      "arc_warden",
+      "enigma",
+      "meepo",
+      "tiny",
+      "void_spirit",
+      "wisp"
+    ],
     "1": [
       "dark_seer",
       "earth_spirit",
@@ -349,19 +366,8 @@
       "ringmaster",
       "sand_king",
       "tinker",
-      "weaver"
-    ],
-    "2": [
-      "ancient_apparition",
-      "arc_warden",
-      "enigma",
-      "meepo",
-      "tiny",
-      "void_spirit",
-      "wisp"
-    ],
-    "3": [
-      "elder_titan"
+      "weaver",
+      "winter_wyvern"
     ]
   }
 }

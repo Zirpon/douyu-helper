@@ -1,11 +1,11 @@
 import Swal2 from 'sweetalert2';
 import alertContent from './alertContent.html';
 import './assets/styles.css';
+import darkcarnival2 from './darkcarnival_act2_token';
+import dc_token_url2 from './darkcarnival_act2_token_url';
 import darkcarnival from './darkcarnival_token';
 import dc_token_url from './darkcarnival_token_url';
 import dota2_heros from './dota2_heros_with_traits';
-import darkcarnival2 from './darkcarnival_act2_token';
-import dc_token_url2 from './darkcarnival_act2_token_url';
 
 // 幕配置：第一幕 午夜逃亡 / 第二幕 混乱寰宇
 const ACTS = {
@@ -312,9 +312,14 @@ function renderTokenButtonList() {
         btn.title = ACTS[actKey].name;
         btn.className = 'dc_act_btn' + (Number(actKey) === currentAct ? ' active' : '');
         btn.dataset.act = actKey;
-        btn.style = 'width:52px;height:52px;border-radius:50%;cursor:pointer;box-sizing:border-box;transition:0.2s;' +
-            'border:3px solid ' + (Number(actKey) === currentAct ? '#ffd54a' : '#999') + ';' +
-            'opacity:' + (Number(actKey) === currentAct ? '1' : '0.55') + ';';
+        btn.style =
+            'width:52px;height:52px;border-radius:50%;cursor:pointer;box-sizing:border-box;transition:0.2s;' +
+            'border:3px solid ' +
+            (Number(actKey) === currentAct ? '#ffd54a' : '#999') +
+            ';' +
+            'opacity:' +
+            (Number(actKey) === currentAct ? '1' : '0.55') +
+            ';';
         btn.addEventListener('click', function () {
             switchAct(Number(actKey));
         });
@@ -388,9 +393,9 @@ function initHeroToken() {
 }
 
 let mainPage =
-    'https://greasyfork.org/zh-CN/scripts/501114-dota2-%E5%80%BE%E5%A4%A9%E4%B9%8B%E6%88%98%E7%AC%AC%E4%B8%89%E5%B9%95-%E5%86%B0%E5%B7%9D%E6%AE%8B%E9%AA%B8-%E6%A0%BC%E7%BD%97%E5%BE%B7%E5%9B%BE%E4%B9%A6%E9%A6%86-%E4%BB%A3%E5%B8%81%E7%AD%9B%E9%80%89%E8%8B%B1%E9%9B%84';
+    'https://greasyfork.org/zh-CN/scripts/584505-dota2-%E6%9A%97%E9%BB%91%E7%8B%82%E6%AC%A2%E5%95%86%E5%BA%97-dark-carnival-store';
 let updateURL =
-    'https://update.greasyfork.org/scripts/501114/dota2%20%E5%80%BE%E5%A4%A9%E4%B9%8B%E6%88%98%E7%AC%AC%E4%B8%89%E5%B9%95%20%E5%86%B0%E5%B7%9D%E6%AE%8B%E9%AA%B8%20%E6%A0%BC%E7%BD%97%E5%BE%B7%E5%9B%BE%E4%B9%A6%E9%A6%86%20%E4%BB%A3%E5%B8%81%E7%AD%9B%E9%80%89%E8%8B%B1%E9%9B%84.user.js';
+    'https://update.greasyfork.org/scripts/584505/DOTA2%20%E6%9A%97%E9%BB%91%E7%8B%82%E6%AC%A2%E5%95%86%E5%BA%97%20Dark%20Carnival%20Store.user.js';
 
 // 按钮类
 class BaseClass {
